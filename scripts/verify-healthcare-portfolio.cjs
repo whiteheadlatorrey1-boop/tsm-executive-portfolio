@@ -11,6 +11,17 @@ const pages = ['docs/index.html', 'docs/portfolio/index.html', 'docs/portfolio/h
 const status = 'Synthetic workflow verified; pilot acceptance pending.';
 const evidence = process.env.PORTFOLIO_EVIDENCE_DIR || '/tmp/tsm-healthcare-portfolio-evidence-20261117';
 const styles = text => text.match(/<style\b[^>]*>[\s\S]*?<\/style>/g) || [];
+// Length of an MP4 from its movie header (mvhd), rounded to m:ss as the site labels it.
+function mp4Length(file) {
+  const b = fs.readFileSync(file), i = b.indexOf('mvhd');
+  if (i < 0) throw new Error('no mvhd box in ' + file);
+  const v1 = b[i + 4] === 1, scale = b.readUInt32BE(i + (v1 ? 24 : 16));
+  const units = v1 ? Number(b.readBigUInt64BE(i + 28)) : b.readUInt32BE(i + 20);
+  const secs = Math.round(units / scale);
+  return Math.floor(secs / 60) + ':' + String(secs % 60).padStart(2, '0');
+}
+const recordings = Object.fromEntries(['healthcare', 'hc-office-manager'].map(slug => [slug, mp4Length(path.join(root, 'docs/portfolio/videos', slug + '-demo.mp4'))]));
+const legacyRecording = /Earlier (demo|standalone|synthetic)|updated recording is coming|Replacement recording pending/;
 let checks = 0;
 const check = (condition, message) => { assert.ok(condition, message); checks++; };
 (async () => {
@@ -70,11 +81,25 @@ const check = (condition, message) => { assert.ok(condition, message); checks++;
           check(body.includes('historical case duplication') || body.includes('Historical case duplication'), file + ': remaining duplication gap');
           check(body.includes('measured accuracy'), file + ': proxy distinction');
         }
-        if (file === 'docs/index.html') for (const slug of ['healthcare', 'hc-office-manager']) {
+        // Re-recorded Healthcare demos (December 3, 2026): every label shows the
+        // real file length and none still calls them earlier or pending.
+        if (file === 'docs/index.html') for (const slug of Object.keys(recordings)) {
+          const length = recordings[slug];
           await page.locator('button[data-slug="' + slug + '"]').click();
           const caption = await page.locator('#demo-cap').innerText();
-          check(caption.includes('Earlier standalone') && caption.includes('Replacement recording pending'), slug + ': honest legacy recording caption');
+          check(caption.includes(' · ' + length + ' · ') && !legacyRecording.test(caption), slug + ': current recording caption ' + caption);
+          check((await page.locator('button[data-slug="' + slug + '"] span').innerText()).trim() === length, slug + ': demo list length');
+          check((await page.locator('a[data-demo="' + slug + '"]').innerText()).trim() === '▶ Demo · ' + length, slug + ': card link reads Demo with length');
+          check(!legacyRecording.test(body), slug + ': no earlier/pending recording wording on the home page');
           await page.locator('video').evaluateAll(els => els.forEach(v => v.pause()));
+        }
+        for (const slug of Object.keys(recordings)) if (file === 'docs/portfolio/' + slug + '.html') {
+          check(body.includes('▶ ' + recordings[slug] + ' narrated demo'), file + ': narrated demo length');
+          check((await page.locator('video').getAttribute('aria-label')).endsWith(', ' + recordings[slug]), file + ': video label length');
+        }
+        if (file === 'docs/portfolio/index.html') for (const slug of Object.keys(recordings)) {
+          check((await page.locator('a.btn[href="' + slug + '.html#demo"]').innerText()).trim() === '▶ Demo', slug + ': portfolio index reads Demo');
+          check(!/earlier|standalone/i.test(await page.locator('a.thumb[href="' + slug + '.html#demo"]').getAttribute('aria-label')), slug + ': portfolio thumbnail label is current');
         }
         if (colorScheme === 'light' && ['docs/portfolio/healthcare.html','docs/portfolio/healthcare-presenter.html','docs/portfolio/healthcare-readiness.html'].includes(file)) {
           const target = path.join(evidence, path.basename(file, '.html') + '-' + width + '.png');
