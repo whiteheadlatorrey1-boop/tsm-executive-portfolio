@@ -8,7 +8,26 @@ const { execFileSync } = require('node:child_process');
 const { chromium } = require('playwright');
 const root = path.resolve(__dirname, '..');
 const pages = ['docs/index.html', 'docs/portfolio/index.html', 'docs/portfolio/healthcare.html', 'docs/portfolio/hc-office-manager.html', 'docs/portfolio/healthcare-summary.html', 'docs/portfolio/hc-office-manager-summary.html', 'docs/portfolio/healthcare-presenter.html', 'docs/portfolio/healthcare-readiness.html', 'index.html', 'transcript.html'];
-const status = 'Synthetic workflow verified; pilot acceptance pending.';
+// Page groups. The presenter/readiness companion pages and the original guided
+// presentation still describe the November 17 synthetic fixture; the public
+// app pages and indexes carry the current hosted-acceptance status.
+const legacyPages = ['docs/portfolio/healthcare-presenter.html', 'docs/portfolio/healthcare-readiness.html', 'index.html', 'transcript.html'];
+const appPages = ['docs/portfolio/healthcare.html', 'docs/portfolio/hc-office-manager.html', 'docs/portfolio/healthcare-summary.html', 'docs/portfolio/hc-office-manager-summary.html'];
+const statusFor = file => legacyPages.includes(file) ? 'Synthetic workflow verified; pilot acceptance pending.'
+  : appPages.includes(file) ? 'Hosted acceptance passed 11/26/2026; owner sign-off pending' : 'Pilot acceptance in progress';
+// PHI/BAA boundary each current page must state, verbatim.
+const baaFor = {
+  'docs/portfolio/healthcare.html': ['no real patient data until a BAA is in place', 'A BAA and security review are required before any PHI is processed.'],
+  'docs/portfolio/healthcare-summary.html': ['no real patient data until a BAA is in place', 'A BAA and security review are required before any PHI is processed.'],
+  'docs/portfolio/hc-office-manager.html': ['no real patient data until a BAA is in place', 'a BAA and security review are required before any patient information.'],
+  'docs/portfolio/hc-office-manager-summary.html': ['no real patient data until a BAA is in place', 'a BAA and security review are required before any patient information.'],
+  'docs/index.html': ['Only after a business associate agreement is signed and the required safeguards are in place.']
+};
+// Claims no page may make, and credential-shaped strings no page may contain.
+const forbiddenClaims = /HIPAA[- ](compliant|certified)|BAA (is )?(signed|in place) (with|for) |PHI[- ]ready/i;
+const credentialShaped = /tsm_session=[A-Za-z0-9._-]{8,}|\b(sk|rk)-[A-Za-z0-9]{20,}|\bgh[pousr]_[A-Za-z0-9]{20,}|\bAKIA[0-9A-Z]{16}\b|-----BEGIN [A-Z ]*PRIVATE KEY-----|"(password|accessCode|access_code)"\s*:\s*"[^"]{6,}"/;
+// Skin baseline: the current site design (main after the December 3, 2026 recordings).
+const SKIN_BASELINE = '7acf3567da0c2f1507b182e8f5e17f1e086a1b29';
 const evidence = process.env.PORTFOLIO_EVIDENCE_DIR || '/tmp/tsm-healthcare-portfolio-evidence-20261117';
 const styles = text => text.match(/<style\b[^>]*>[\s\S]*?<\/style>/g) || [];
 // Length of an MP4 from its movie header (mvhd), rounded to m:ss as the site labels it.
@@ -43,9 +62,10 @@ const check = (condition, message) => { assert.ok(condition, message); checks++;
     for (const file of pages) {
       const current = fs.readFileSync(path.join(root, file), 'utf8');
       if (!file.endsWith('healthcare-presenter.html') && !file.endsWith('healthcare-readiness.html')) {
-        const previous = execFileSync('git', ['show', '368150ec:' + file], { cwd: root, encoding: 'utf8' });
+        const previous = execFileSync('git', ['show', SKIN_BASELINE + ':' + file], { cwd: root, encoding: 'utf8' });
         assert.deepEqual(styles(current), styles(previous), file + ': retain existing skin'); checks++;
       }
+      check(!credentialShaped.test(current), file + ': no credential-shaped strings in the page source');
     }
     for (const width of [1280, 390]) for (const colorScheme of ['light', 'dark']) {
       const context = await browser.newContext({ viewport: { width, height: 900 }, colorScheme });
@@ -57,8 +77,13 @@ const check = (condition, message) => { assert.ok(condition, message); checks++;
         await page.goto(origin + '/' + file, { waitUntil: 'domcontentloaded' });
         await page.evaluate(() => document.fonts.ready);
         const body = await page.locator('body').innerText();
-        check(body.toLowerCase().includes(status.toLowerCase()), file + ': status');
-        check(body.includes('$340') && body.includes('$22,420'), file + ': synthetic fixture values');
+        check(body.toLowerCase().includes(statusFor(file).toLowerCase()), file + ': status');
+        if (legacyPages.includes(file)) check(body.includes('$340') && body.includes('$22,420'), file + ': synthetic fixture values');
+        else check(body.includes('All demo data is synthetic.'), file + ': synthetic data statement');
+        // Full text, including collapsed FAQ answers that innerText omits.
+        const fullText = (await page.locator('body').textContent()).replace(/\s+/g, ' ');
+        for (const sentence of baaFor[file] || []) check(fullText.includes(sentence), file + ': PHI/BAA boundary "' + sentence + '"');
+        check(!forbiddenClaims.test(fullText), file + ': no HIPAA/BAA/PHI readiness claim');
         check(!errors.length, file + ': no uncaught JavaScript errors: ' + errors.join('; '));
         const layout = await page.evaluate(() => ({ width: innerWidth, scrollWidth: document.documentElement.scrollWidth }));
         check(layout.scrollWidth <= layout.width + 1, file + ': horizontal overflow ' + JSON.stringify(layout));
@@ -75,11 +100,20 @@ const check = (condition, message) => { assert.ok(condition, message); checks++;
             check(target.includes('id="' + id + '"') || target.includes("id='" + id + "'"), file + ': missing anchor ' + link);
           }
         }
-        if (file.endsWith('healthcare-presenter.html') || file.endsWith('healthcare-readiness.html') || file.endsWith('/healthcare.html')) {
+        if (file.endsWith('healthcare-presenter.html') || file.endsWith('healthcare-readiness.html')) {
           check(body.includes('HC-CLM-77412') && body.includes('doc-cb8a6600-n0'), file + ': identifiers');
           check(body.includes('1794942277839.json') && body.includes('ChatGPT'), file + ': attributed artifact');
           check(body.includes('historical case duplication') || body.includes('Historical case duplication'), file + ': remaining duplication gap');
           check(body.includes('measured accuracy'), file + ': proxy distinction');
+          // Both companion pages state the December 3 recordings and no longer call them pending.
+          check(body.includes('Healthcare Denial Review (' + recordings.healthcare + ')') && body.includes('HC Office Manager (' + recordings['hc-office-manager'] + ')') && body.includes('December 3, 2026'), file + ': December 3 recordings stated with real lengths');
+          check(!/Capture pending|earlier standalone|Replacement recording|replacement-recording/i.test(body), file + ': no pending or earlier recording wording');
+        }
+        // The app page's current boundaries replace the November 17 fixture section.
+        if (file === 'docs/portfolio/healthcare.html') {
+          check(body.includes('walk 59 of 59') && body.includes('after-deploy 52 of 52') && body.includes('after-restart 52 of 52'), file + ': hosted acceptance results');
+          check(body.includes('Clinical conclusions and recoverable revenue are never assessed.'), file + ': clinical and revenue boundary');
+          check(body.includes('Nothing submits an appeal or contacts a payer or provider.'), file + ': no payer contact boundary');
         }
         // Re-recorded Healthcare demos (December 3, 2026): every label shows the
         // real file length and none still calls them earlier or pending.
