@@ -141,6 +141,56 @@ details p{color:var(--muted);margin-top:10px;max-width:72ch}
 footer{padding-block:36px 56px;color:var(--muted);font-size:.85rem;display:grid;gap:8px}
 footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 footer a{color:var(--muted)}
+
+/* Live-system refresh: calm glass and slow gradients. Colors are the brand ink, signal orange and teal only.
+   Motion lives inside prefers-reduced-motion:no-preference and only moves background position, opacity and shadows (no layout shift).
+   Pricing, FAQ and the security page stay plain. */
+:root{--glass:color-mix(in srgb,var(--surface) 84%,transparent);--glass-line:color-mix(in srgb,var(--ink) 12%,transparent);--mesh-a:color-mix(in srgb,var(--signal) 13%,transparent);--mesh-b:color-mix(in srgb,var(--teal) 13%,transparent);--mesh-c:color-mix(in srgb,var(--signal) 7%,transparent)}
+/* 1. hero mesh */
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;z-index:-1;inset:-24px 0;border-radius:36px;pointer-events:none;
+ background:radial-gradient(42% 55% at 18% 30%,var(--mesh-a),transparent 70%),radial-gradient(38% 50% at 82% 24%,var(--mesh-b),transparent 70%),radial-gradient(45% 55% at 58% 92%,var(--mesh-c),transparent 70%);
+ background-size:160% 160%,160% 160%,160% 160%;background-position:0% 0%,100% 0%,50% 100%;
+ -webkit-mask-image:radial-gradient(closest-side,#000 50%,transparent 100%);mask-image:radial-gradient(closest-side,#000 50%,transparent 100%)}
+/* 2. delivery queue as frosted glass */
+.queue{position:relative;background:var(--glass);border-color:var(--glass-line);box-shadow:0 30px 80px -40px rgba(10,20,30,.45),inset 0 1px 0 color-mix(in srgb,#fff 40%,transparent)}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.queue{-webkit-backdrop-filter:blur(16px) saturate(1.25);backdrop-filter:blur(16px) saturate(1.25)}}
+.queue-head{position:relative}
+.queue-head b::before{content:"";position:absolute;left:-14px;top:calc(50% + 1px);width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 55%,transparent)}
+.q-row{margin-inline:-8px;padding-inline:10px;border-radius:10px;border-bottom-color:color-mix(in srgb,var(--line) 70%,transparent)}
+/* 3. service cards */
+#services .sector{position:relative}
+.svc{position:relative;background:var(--glass);border-color:transparent}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.svc{-webkit-backdrop-filter:blur(10px) saturate(1.15);backdrop-filter:blur(10px) saturate(1.15)}}
+@supports ((mask-composite:exclude) or (-webkit-mask-composite:xor)){
+ .svc::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;opacity:.55;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--signal) 70%,transparent),color-mix(in srgb,var(--ink) 14%,transparent) 45%,color-mix(in srgb,var(--teal) 70%,transparent));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask-composite:exclude}
+ .svc:hover::before,.svc:focus-within::before{opacity:1}
+ .svc:hover,.svc:focus-within{box-shadow:0 0 28px -8px color-mix(in srgb,var(--signal) 60%,transparent),0 0 22px -10px color-mix(in srgb,var(--teal) 55%,transparent)}}
+@supports not ((mask-composite:exclude) or (-webkit-mask-composite:xor)){.svc{border-color:var(--line)}}
+.svc .links a{color:color-mix(in srgb,var(--signal) 78%,var(--ink))}
+:root[data-theme="dark"] .svc .links a{color:var(--signal)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .svc .links a{color:var(--signal)}}
+#services{background:radial-gradient(40% 30% at 8% 18%,var(--mesh-b),transparent 70%),radial-gradient(36% 28% at 92% 70%,var(--mesh-a),transparent 70%)}
+/* 4. scan line on section dividers (not on pricing or the FAQ) */
+section.band:not(#pricing):not(#faq){position:relative}
+section.band:not(#pricing):not(#faq)::before{content:"";position:absolute;left:0;right:0;top:-1px;height:1px;pointer-events:none;
+ background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--signal) 75%,transparent) 50%,transparent) no-repeat;background-size:22% 100%;background-position:-30% 0;opacity:.0}
+@media (prefers-reduced-motion:no-preference){
+ .hero::before{animation:tsm-mesh 26s ease-in-out infinite alternate}
+ @keyframes tsm-mesh{0%{background-position:0% 0%,100% 0%,50% 100%}50%{background-position:60% 40%,40% 60%,20% 70%}100%{background-position:100% 100%,0% 100%,80% 10%}}
+ .queue-head b::before{animation:tsm-live 2.6s ease-out infinite}
+ @keyframes tsm-live{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 55%,transparent)}70%,100%{box-shadow:0 0 0 8px transparent}}
+ .q-row{animation:tsm-flow 12s ease-in-out infinite}
+ .q-row:nth-of-type(3){animation-delay:3s}.q-row:nth-of-type(4){animation-delay:6s}.q-row:nth-of-type(5){animation-delay:9s}
+ @keyframes tsm-flow{0%{background:transparent}6%,22%{background:color-mix(in srgb,var(--signal) 9%,transparent)}30%,100%{background:transparent}}
+ .svc::before,.svc{transition:opacity .25s,box-shadow .25s}
+ .svc .status.live{animation:tsm-badge 3.4s ease-in-out infinite}
+ @keyframes tsm-badge{0%,100%{text-shadow:0 0 0 transparent}50%{text-shadow:0 0 12px color-mix(in srgb,var(--ok) 45%,transparent)}}
+ section.band:not(#pricing):not(#faq)::before{opacity:.9;animation:tsm-scan 11s linear infinite}
+ @keyframes tsm-scan{from{background-position:-30% 0}to{background-position:130% 0}}
+}
 </style></head><body>
 <header class="nav"><div class="wrap"><a class="logo" href="#top" aria-label="Time Sensitive Matters home"><span class="logo-mark" aria-hidden="true"></span><span>Time Sensitive Matters<small>TSM Consultz LLC</small></span></a>
 <nav aria-label="Main"><a href="#services">Services</a><a href="#how">How it works</a><a href="#demos">Demos</a><a href="#pricing">Pricing</a><a href="about.html">About</a><a class="btn signal" href="#contact">Book a demo</a></nav></div></header>
