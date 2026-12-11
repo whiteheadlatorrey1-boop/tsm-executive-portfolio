@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Quote-to-Cash Strategist for SAP · Executive summary</title><meta name="description" content="Follows one order through master data, catalog, CRM, CPQ, approval and order-to-cash, so a bad customer or product record is traced to the quotes and orders it breaks, and handed to an executive with the evidence."><style>
 :root{--bg:#f6f7fb;--surface:#ffffff;--surface2:#eef1f8;--ink:#121726;--muted:#5b6478;--line:#dde2ee;--a:#5b3fd9;--a-ink:#ffffff;--ok:#0d8a5b;--warn:#9a5b00;--bad:#b42335;
  --shadow:0 18px 50px rgba(18,23,38,.10);color-scheme:light}
@@ -78,15 +78,15 @@ td.t{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
 <div class="box good"><span class="n">THE VALUE</span><p><b>Bad master data caught before it reaches a customer quote</b></p><p><b>One view of where an order is stuck, across systems</b></p><p><b>Each fix routed to the team that owns the source record</b></p></div></section>
 <section class="two"><div><h3>What it does</h3><ul class="ticks" style="margin-top:10px;grid-template-columns:1fr"><li>Chain view in process order: MDM, Catalog, CRM, CPQ, Approval, O2C</li><li>Governance and Integration Hub watch the handoffs between stages</li><li>Trace a problem upstream to its source record and downstream to the orders it touches</li><li>Labeled sample evidence until your own exports are loaded</li><li>Executive handoff into the Enterprise Digital Twin</li><li>Architect walkthrough mode for S/4HANA, FICO, analytics and HXM conversations</li></ul></div>
 <div class="kv"><div><span>Best-fit clients</span><b>Companies running SAP Commerce, CRM/C4C, CPQ and SD, and the partners and integrators who support them</b></div><div><span>Roles</span><b>Process analyst, Master data owner, Sales operations, Executive</b></div>
-<div><span>Pricing</span><b>$2,500 a month for one quote-to-cash flow</b></div><div><span>Status</span><b>Live pilot</b></div>
+<div><span>Pricing</span><b>Request a customized quote</b></div><div><span>Status</span><b>Synthetic pilot preview</b></div>
 <div><span>Governance</span><b>Human review, versioning, audit trail</b></div></div></section>
 <section><h3>How a pilot runs</h3><ol class="steps"><li><div><h3>Week 1 · Set up</h3><p>Accounts and roles created; synthetic or approved sample data loaded.</p></div></li>
-<li><div><h3>Weeks 2–4 · Run</h3><p>Your team runs the daily flow on real-shaped work with TSM support.</p></div></li>
-<li><div><h3>Week 5 · Decide</h3><p>Review results together and decide on a monthly service.</p></div></li></ol>
-<div class="note">Hosted acceptance on synthetic data, three modules, each signed off by the owner: Quote-to-Cash (11/24/2026: 60 of 60 checks plus 14 of 14 after a restart), Order-to-Cash (11/25/2026: 89 of 89 plus 18 of 18 after a restart, covering credit hold and release, invoicing, partial and short payments, aging, dunning and DSO) and Master Data (11/25/2026: bad customer and product records block quotes and orders until finance approves the fix; 18 of 18 after a restart). Prices and credit limits are illustrative; no SAP system is called. No live SAP connection in the pilot: it works from exports and labeled sample evidence. Not affiliated with or endorsed by SAP SE. Your team reviews every recommendation before any change is made in SAP. Contact <a href="mailto:torreyw94@tsmatter.com">torreyw94@tsmatter.com</a>.</div></section>
-<section class="noprint"><div class="ctas"><a class="btn sm primary" href="https://tsm-shell.fly.dev/html/war-rooms/sap/sap-strategist.html" target="_blank" rel="noopener">Open live app ↗</a><a class="btn sm" href="sap-q2c.html">App page</a><a class="btn sm" href="sap-q2c.html#demo">▶ Watch demo</a></div></section>
+<li><div><h3>During the pilot · Run</h3><p>Your team runs the daily flow on real-shaped work with TSM support.</p></div></li>
+<li><div><h3>End of pilot · Review</h3><p>Review results together and decide on a monthly service.</p></div></li></ol>
+</section>
+<section class="noprint"><div class="ctas"><a class="btn sm primary" href="/contact/?topic=private-demonstration">Request a private demonstration</a><a class="btn sm" href="sap-q2c.html">App page</a><a class="btn sm" href="/contact/?topic=private-demonstration">Request a private demonstration</a></div></section>
 <footer><p>All demo data is synthetic. No real client records, outcomes or endorsements are shown. Every pilot keeps people in charge: results are reviewed before release.</p>
-<p>Narration voice: Piper LibriTTS (CC BY 4.0, openslr.org/60). Contact: <a href="mailto:torreyw94@tsmatter.com">torreyw94@tsmatter.com</a></p></footer></div><script>
+<p>Contact: <a href="mailto:torreyw94@tsmatter.com">torreyw94@tsmatter.com</a></p></footer></div><script>
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy]');if(!b)return;
  const el=document.getElementById(b.dataset.copy);try{await navigator.clipboard.writeText(el.innerText);b.textContent='Copied';}catch{b.textContent='Select and copy';}
  setTimeout(()=>b.textContent='Copy script',1600);});

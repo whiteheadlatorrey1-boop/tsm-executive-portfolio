@@ -1,0 +1,287 @@
+{
+  "scope": "Commercial applications and services",
+  "applications": [
+    {
+      "id": "construction",
+      "name": "Construction BPO",
+      "sector": "Construction",
+      "description": "Job-cost and billing review for contractors.",
+      "capabilities": [
+        "Review margin and billing exceptions"
+      ],
+      "page": "/portfolio/construction.html"
+    },
+    {
+      "id": "servicenow-l1",
+      "name": "ServiceNow L1 Ticket Copilot",
+      "sector": "IT Service Management",
+      "description": "Ticket triage, response drafting and technician review for service desks.",
+      "capabilities": [
+        "Organize intake and route exceptions"
+      ],
+      "page": "/portfolio/l1.html"
+    },
+    {
+      "id": "career",
+      "name": "Career Training Platform",
+      "sector": "Workforce Training",
+      "description": "Learning pathways, skills practice and review for career training providers.",
+      "capabilities": [
+        "Track learner progress and readiness"
+      ],
+      "page": "/portfolio/career.html"
+    },
+    {
+      "id": "music",
+      "name": "Song Builder (Music)",
+      "sector": "Music & Creators",
+      "description": "Songwriting and arrangement support for independent artists and creative teams.",
+      "capabilities": [
+        "Draft and develop song ideas"
+      ],
+      "page": "/portfolio/music.html"
+    },
+    {
+      "id": "bpo-services",
+      "name": "BPO Services",
+      "sector": "Business Process Outsourcing",
+      "description": "Reviewed back-office work across document intake, exception handling and delivery.",
+      "capabilities": [
+        "Coordinate human review and reporting"
+      ],
+      "page": "/portfolio/bpo-services.html"
+    },
+    {
+      "id": "college",
+      "name": "College Command - Financial Aid Verification",
+      "sector": "Higher Education",
+      "description": "Financial-aid document review and missing-item follow-up for colleges.",
+      "capabilities": [
+        "Organize verification work for staff review"
+      ],
+      "page": "/portfolio/college.html"
+    },
+    {
+      "id": "pm-copilot",
+      "name": "PM Copilot",
+      "sector": "Property Management",
+      "description": "Maintenance work tracking and prioritization for property operations.",
+      "capabilities": [
+        "Review overdue requests and assignments"
+      ],
+      "page": "/portfolio/pm-copilot.html"
+    },
+    {
+      "id": "real-estate",
+      "name": "Real Estate Operations",
+      "sector": "Real Estate",
+      "description": "Transaction document review and closing-file follow-up.",
+      "capabilities": [
+        "Identify missing items and coordinate next steps"
+      ],
+      "page": "/portfolio/real-estate.html"
+    },
+    {
+      "id": "insurance-coi",
+      "name": "Insurance COI Review",
+      "sector": "Insurance",
+      "description": "Certificate-of-insurance review for vendor and contractor programs.",
+      "capabilities": [
+        "Compare certificates with requirements and route exceptions"
+      ],
+      "page": "/portfolio/insurance.html"
+    },
+    {
+      "id": "healthcare-denial-review",
+      "name": "Healthcare Denial Review",
+      "sector": "Healthcare Revenue Cycle",
+      "description": "Denial review and appeal prioritization for healthcare teams.",
+      "capabilities": [
+        "Identify cases for qualified review"
+      ],
+      "page": "/portfolio/healthcare.html"
+    },
+    {
+      "id": "hc-office-manager",
+      "name": "Healthcare Office Manager",
+      "sector": "Healthcare Operations",
+      "description": "Healthcare office intake, routing and follow-up coordination.",
+      "capabilities": [
+        "Organize document queues and exception review"
+      ],
+      "page": "/portfolio/hc-office-manager.html"
+    },
+    {
+      "id": "legal",
+      "name": "Legal Operations",
+      "sector": "Legal",
+      "description": "Document organization, summaries and matter preparation for attorney review.",
+      "capabilities": [
+        "Prepare review packets and organize follow-up"
+      ],
+      "page": "/portfolio/legal.html"
+    },
+    {
+      "id": "meridian",
+      "name": "Meridian Industrial Intelligence",
+      "sector": "Manufacturing & Industrial",
+      "description": "Operational intelligence for disruption assessment, modeled financial exposure and accountable executive review.",
+      "capabilities": [
+        "Operational assessment and modeled financial exposure",
+        "Governed Strategist and Executive review",
+        "Aerospace, Advanced Detection, BESS, Gigafactory, Plant Operations, Supplier Disruption, Cyber Incident, Healthcare Thermal Continuity, Life Sciences Production Continuity, Industrial Capital Project Recovery, Enterprise Cascade, SAP Integration and Digital Twin"
+      ],
+      "page": "/portfolio/index.html#meridian-industrial-intelligence"
+    },
+    {
+      "id": "sap",
+      "name": "SAP Quote-to-Cash",
+      "sector": "Enterprise Operations (SAP)",
+      "description": "Quote-to-cash review for pricing exceptions, approvals and order readiness.",
+      "capabilities": [
+        "Review quote, credit and order exceptions"
+      ],
+      "page": "/portfolio/sap-q2c.html"
+    },
+    {
+      "id": "digital-twin",
+      "name": "Digital Twin",
+      "sector": "Enterprise Operations",
+      "description": "Enterprise visibility across operating signals, dependencies and decision priorities.",
+      "capabilities": [
+        "Bring cross-functional signals into one review"
+      ],
+      "page": "/portfolio/index.html#meridian-industrial-intelligence"
+    },
+    {
+      "id": "hotelops",
+      "name": "HotelOps / Concierge Command",
+      "sector": "Hospitality",
+      "description": "Housekeeping, maintenance and guest-service work coordination.",
+      "capabilities": [
+        "Prioritize service queues and overdue requests"
+      ],
+      "page": "/portfolio/hotelops.html"
+    },
+    {
+      "id": "mortgage",
+      "name": "Mortgage / Title Exceptions",
+      "sector": "Mortgage",
+      "description": "Mortgage servicing file review and exception routing.",
+      "capabilities": [
+        "Organize missing documents and review priorities"
+      ],
+      "page": "/portfolio/mortgage.html"
+    },
+    {
+      "id": "schools",
+      "name": "Schools Command (K-12)",
+      "sector": "K-12 Education",
+      "description": "Grant expenditure and fund-code review for school districts.",
+      "capabilities": [
+        "Identify spending exceptions for review"
+      ],
+      "page": "/portfolio/schools.html"
+    },
+    {
+      "id": "finops",
+      "name": "FinOps Cash Leak Review",
+      "sector": "Financial Operations",
+      "description": "Financial reconciliation, cash-leak review and month-end controller support.",
+      "capabilities": [
+        "Review payment, receivable and billing exceptions"
+      ],
+      "page": "/portfolio/finops.html"
+    },
+    {
+      "id": "mortgage-title",
+      "name": "Mortgage and Title Intelligence",
+      "sector": "Mortgage and Property",
+      "description": "Mortgage and title closing-readiness review.",
+      "capabilities": [
+        "Coordinate title, file and closing exceptions"
+      ],
+      "page": "/portfolio/mortgage-title.html"
+    },
+    {
+      "id": "career-academy",
+      "name": "Career and Certification Academy",
+      "sector": "Education and Workforce",
+      "description": "Structured career learning, certification study and applied practice.",
+      "capabilities": [
+        "Build a learning path and review progress"
+      ],
+      "page": "/portfolio/career.html"
+    },
+    {
+      "id": "workforce-placement",
+      "name": "Workforce Placement",
+      "sector": "Education and Workforce",
+      "description": "Candidate qualification and employer coordination.",
+      "capabilities": [
+        "Review role fit and candidate readiness"
+      ],
+      "page": "/portfolio/career.html"
+    },
+    {
+      "id": "game-studio",
+      "name": "Game Development Studio",
+      "sector": "Creative and Entertainment",
+      "description": "Game prototyping, production planning and interactive experience development.",
+      "capabilities": [
+        "Scope prototypes and coordinate game production"
+      ],
+      "page": "/portfolio/index.html#additional-business-divisions"
+    },
+    {
+      "id": "game-audio",
+      "name": "Game Audio Pro / Artist Edition",
+      "sector": "Creative and Entertainment",
+      "description": "Game soundtrack and artist-edition production for interactive experiences.",
+      "capabilities": [
+        "Plan original music and artist content for game moments"
+      ],
+      "page": "/portfolio/index.html#additional-business-divisions"
+    },
+    {
+      "id": "facilities",
+      "name": "Facilities Intelligence Copilot",
+      "sector": "Manufacturing & Industrial",
+      "description": "Facilities document and continuity review for operating teams.",
+      "capabilities": [
+        "Organize maintenance findings for human review"
+      ],
+      "page": "/portfolio/facilities-intelligence.html"
+    },
+    {
+      "id": "ai-product-operations",
+      "name": "AI Product Operations",
+      "sector": "Enterprise Technology",
+      "description": "Evaluation, assurance and cost oversight for AI-enabled workflows.",
+      "capabilities": [
+        "Review quality, operating cost and governance"
+      ],
+      "page": "/portfolio/ai-product-operations.html"
+    },
+    {
+      "id": "sap-finance",
+      "name": "SAP Finance Intelligence",
+      "sector": "Financial Operations",
+      "description": "Financial operations review across journal, ledger, assets and consolidation workflows.",
+      "capabilities": [
+        "Organize finance controls and exception review"
+      ],
+      "page": "/portfolio/sap-finance.html"
+    },
+    {
+      "id": "digital-entertainment-academy",
+      "name": "Digital Entertainment Academy",
+      "sector": "Education and Workforce",
+      "description": "Applied learning for creative production and interactive entertainment.",
+      "capabilities": [
+        "Practice production workflows and review learning progress"
+      ],
+      "page": "/portfolio/index.html#additional-business-divisions"
+    }
+  ]
+}
