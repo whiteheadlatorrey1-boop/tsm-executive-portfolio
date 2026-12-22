@@ -84,11 +84,9 @@
       "id": "real-estate",
       "name": "Real Estate Intelligence",
       "sector": "Real Estate",
-      "description": "Review property cash flow and transaction exceptions across a portfolio.",
+      "description": "Review property exceptions across a portfolio.",
       "capabilities": [
-        "Compare receipts, expenses and property obligations.",
-        "Route mortgage and title document questions to qualified reviewers.",
-        "Review outstanding items in a weekly portfolio report."
+        "Review outstanding items in a portfolio report."
       ],
       "page": "/portfolio/real-estate.html",
       "review": "Valuation, lending and title decisions remain with qualified professionals."
@@ -201,10 +199,9 @@
       "id": "schools",
       "name": "Schools Intelligence",
       "sector": "K-12 Education",
-      "description": "Coordinate school administration, budgeting and grant oversight.",
+      "description": "Review grant budgets.",
       "capabilities": [
         "Compare planned spending to reported expenses.",
-        "Track grant documentation and follow-up dates.",
         "Prepare a reviewed administrative summary for authorized recipients."
       ],
       "page": "/portfolio/schools.html",
