@@ -82,7 +82,7 @@
     },
     {
       "id": "real-estate",
-      "name": "Real Estate Intelligence",
+      "name": "Real Estate",
       "sector": "Real Estate",
       "description": "Review property exceptions across a portfolio.",
       "capabilities": [
