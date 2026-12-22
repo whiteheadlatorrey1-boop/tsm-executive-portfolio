@@ -31,19 +31,21 @@
       "id": "career",
       "name": "Career Training Platform",
       "sector": "Workforce Training",
-      "description": "Learning pathways, skills practice and review for career training providers.",
+      "description": "The demonstration uses one sample learner: progress is reviewed and published as a report.",
       "capabilities": [
-        "Track learner progress and readiness"
+        "Review with documented reason codes",
+        "Course completion kept separate from certification or placement"
       ],
       "page": "/portfolio/career.html"
     },
     {
       "id": "music",
-      "name": "Song Builder (Music)",
+      "name": "Music Song Builder",
       "sector": "Music & Creators",
-      "description": "Songwriting and arrangement support for independent artists and creative teams.",
+      "description": "A songwriting workspace with a co-writer at every step.",
       "capabilities": [
-        "Draft and develop song ideas"
+        "Three ideas per step to keep, edit or replace",
+        "Printable Take Sheet for the first recording"
       ],
       "page": "/portfolio/music.html"
     },
@@ -51,9 +53,10 @@
       "id": "bpo-services",
       "name": "BPO Services",
       "sector": "Business Process Outsourcing",
-      "description": "Reviewed back-office work across document intake, exception handling and delivery.",
+      "description": "Bring approved work from selected services into a shared delivery queue. Agree reporting, review and escalation responsibilities with your team.",
       "capabilities": [
-        "Coordinate human review and reporting"
+        "Review related issues across participating services",
+        "Agree the reporting scope and service levels for selected services"
       ],
       "page": "/portfolio/bpo-services.html"
     },
@@ -61,9 +64,10 @@
       "id": "college",
       "name": "College Command - Financial Aid Verification",
       "sector": "Higher Education",
-      "description": "Financial-aid document review and missing-item follow-up for colleges.",
+      "description": "Financial-aid case handling: intake, missing documents, review and an approved student-facing report.",
       "capabilities": [
-        "Organize verification work for staff review"
+        "Missing-document tracking",
+        "Approved student-facing report and PDF"
       ],
       "page": "/portfolio/college.html"
     },
@@ -121,9 +125,10 @@
       "id": "hc-office-manager",
       "name": "Healthcare Office Manager",
       "sector": "Healthcare Operations",
-      "description": "Healthcare office intake, routing and follow-up coordination.",
+      "description": "Back-office documents checked for money at risk and sent for an executive decision.",
       "capabilities": [
-        "Organize document queues and exception review"
+        "Amounts, totals and differences calculated in code from the document, with the math shown",
+        "Approvals are recorded"
       ],
       "page": "/portfolio/hc-office-manager.html"
     },
@@ -144,10 +149,9 @@
       "id": "meridian",
       "name": "Meridian Industrial Intelligence",
       "sector": "Manufacturing & Industrial",
-      "description": "Operational intelligence for disruption assessment, modeled financial exposure and accountable executive review.",
+      "description": "Follow disruptions from source findings and financial exposure through recommendations and executive review.",
       "capabilities": [
-        "Operational assessment and modeled financial exposure",
-        "Governed Strategist and Executive review",
+        "Controlled scenarios illustrate potential impacts and review decisions",
         "Aerospace, Advanced Detection, BESS, Gigafactory, Plant Operations, Supplier Disruption, Cyber Incident, Healthcare Thermal Continuity, Life Sciences Production Continuity, Industrial Capital Project Recovery, Enterprise Cascade, SAP Integration and Digital Twin"
       ],
       "page": "/portfolio/index.html#meridian-industrial-intelligence"
@@ -166,10 +170,8 @@
       "id": "digital-twin",
       "name": "Digital Twin",
       "sector": "Enterprise Operations",
-      "description": "Enterprise visibility across operating signals, dependencies and decision priorities.",
-      "capabilities": [
-        "Concept demonstration: signals from several areas in one review"
-      ],
+      "description": "Enterprise signals, dependencies and coordinated decisions.",
+      "capabilities": [],
       "page": "/portfolio/index.html#meridian-industrial-intelligence"
     },
     {
@@ -187,11 +189,12 @@
     },
     {
       "id": "mortgage",
-      "name": "Mortgage / Title Exceptions",
+      "name": "Mortgage Servicing Compliance",
       "sector": "Mortgage",
-      "description": "Mortgage servicing file review and exception routing.",
+      "description": "Compares amounts due with amounts received on sample loans and flags shortfalls and excess for human review.",
       "capabilities": [
-        "Organize missing documents and review priorities"
+        "Total due and variance for each loan",
+        "Shortfall, excess and match flags"
       ],
       "page": "/portfolio/mortgage.html"
     },
@@ -234,30 +237,24 @@
       "id": "career-academy",
       "name": "Career and Certification Academy",
       "sector": "Education and Workforce",
-      "description": "Structured career learning, certification study and applied practice.",
-      "capabilities": [
-        "Concept demonstration: learning pathways and certification study"
-      ],
+      "description": "Learning pathways and certification study.",
+      "capabilities": [],
       "page": "/portfolio/career.html"
     },
     {
       "id": "workforce-placement",
       "name": "Workforce Placement",
       "sector": "Education and Workforce",
-      "description": "Candidate qualification and employer coordination.",
-      "capabilities": [
-        "Concept demonstration: candidate eligibility review"
-      ],
+      "description": "Candidate eligibility review.",
+      "capabilities": [],
       "page": "/portfolio/career.html"
     },
     {
       "id": "game-studio",
       "name": "Game Development Studio",
       "sector": "Creative and Entertainment",
-      "description": "Game prototyping, production planning and interactive experience development.",
-      "capabilities": [
-        "Concept demonstration: game prototyping"
-      ],
+      "description": "Game prototyping.",
+      "capabilities": [],
       "page": "/portfolio/index.html#additional-business-divisions"
     },
     {
@@ -287,9 +284,10 @@
       "id": "ai-product-operations",
       "name": "AI Product Operations",
       "sector": "Enterprise Technology",
-      "description": "Evaluation, assurance and cost oversight for AI-enabled workflows.",
+      "description": "Independent AI operations portfolio demonstrating evaluation, assurance, spending controls and operational governance.",
       "capabilities": [
-        "Review quality, operating cost and governance"
+        "AI evaluation and assurance",
+        "Illustrative provider comparison"
       ],
       "page": "/portfolio/ai-product-operations.html"
     },
@@ -297,9 +295,10 @@
       "id": "sap-finance",
       "name": "SAP Finance Intelligence",
       "sector": "Financial Operations",
-      "description": "Financial operations review across journal, ledger, assets and consolidation workflows.",
+      "description": "Independent financial intelligence portfolio demonstrating governed accounting workflows and financial controls.",
       "capabilities": [
-        "Organize finance controls and exception review"
+        "Financial journal review",
+        "Reconciliation and ledger controls"
       ],
       "page": "/portfolio/sap-finance.html"
     },
@@ -307,10 +306,8 @@
       "id": "digital-entertainment-academy",
       "name": "Digital Entertainment Academy",
       "sector": "Education and Workforce",
-      "description": "Applied learning for creative production and interactive entertainment.",
-      "capabilities": [
-        "Concept demonstration: production workflow practice"
-      ],
+      "description": "Production workflow practice for creative and interactive entertainment.",
+      "capabilities": [],
       "page": "/portfolio/index.html#additional-business-divisions"
     },
     {
