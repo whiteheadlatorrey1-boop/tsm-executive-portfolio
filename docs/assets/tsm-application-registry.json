@@ -5,11 +5,11 @@
       "id": "construction",
       "name": "Construction Intelligence & Construction BPO",
       "sector": "Construction",
-      "description": "Follow a job from opportunity and estimate through contract award, mobilization and closeout review.",
+      "description": "Review work in progress on fictional projects, from costs and billing to a report a person approves.",
       "capabilities": [
-        "Bring the approved bid budget into job costing through a controlled handoff. Compare actual costs and forecasts to see where margin is under pressure.",
-        "Review work in progress (WIP), reconcile progress billing and separate pending change orders from authorized work. A billing gap does not establish cash recovery.",
-        "Track subcontractor compliance documents, payments and retainage. Carry unresolved items into the executive report and closeout review."
+        "Compare contract values, actual costs and cost forecasts to see where margin is under pressure.",
+        "Review work in progress (WIP), compare billing with earned revenue and keep pending change orders separate. A billing gap does not establish cash recovery.",
+        "Flag retainage variances and missing lien waiver evidence, and carry open items into the report."
       ],
       "page": "/portfolio/construction.html",
       "review": "The lifecycle has been exercised with fictional projects. Customer imports, approvals and release procedures require separate validation."
@@ -18,11 +18,11 @@
       "id": "servicenow-l1",
       "name": "ServiceNow L1 Intelligence and Automation",
       "sector": "IT Service Management",
-      "description": "Help technicians classify tickets, coordinate requests and document the next decision.",
+      "description": "Draft a category, path and work note for sample tickets, for a technician to approve.",
       "capabilities": [
-        "Classify the request and prepare fulfillment steps. Scope onboarding and offboarding checklists with the customer before use.",
-        "Compare asset tags and recovery records. Hold discrepancies for technician confirmation before preparing work notes.",
-        "Draft a resolution, flag missing closure evidence and summarize open actions for service leadership."
+        "Record a synthetic ticket by picking one of five scenarios and the impact. Ticket text is not read.",
+        "Send tickets affecting more than one user to level 2, and list what was not assessed.",
+        "A technician approves the drafted resolution. A weekly account review summarizes the tickets."
       ],
       "page": "/portfolio/l1.html",
       "review": "The demonstration uses fictional tickets. Live ServiceNow updates, fulfillment and equipment recovery require separately authorized processes."
@@ -71,11 +71,11 @@
       "id": "pm-copilot",
       "name": "PM Copilot",
       "sector": "Property Management",
-      "description": "See which commitments need attention and who owns the next step.",
+      "description": "See which maintenance requests are overdue or aging, and which vendor has each one.",
       "capabilities": [
-        "Organize assignments by owner and deadline.",
-        "Review dependencies and overdue follow-ups.",
-        "Bring unresolved actions to the management review."
+        "Organize requests by property, vendor, status and due date.",
+        "List overdue requests and requests open seven days or more.",
+        "Bring open requests to a person for review."
       ],
       "page": "/portfolio/pm-copilot.html",
       "review": "Managers retain authority over scheduling and escalation."
@@ -95,11 +95,11 @@
       "id": "insurance-coi",
       "name": "Insurance COI Review",
       "sector": "Insurance",
-      "description": "Keep certificate follow-up visible as supplier obligations change.",
+      "description": "Check a certificate of insurance against requirements, one subcontractor at a time.",
       "capabilities": [
-        "Organize documented policy identifiers, dates and limits.",
-        "Flag missing records and renewal questions.",
-        "Route exceptions to a qualified reviewer before acceptance."
+        "Record policy lines, limits, endorsements and expiry dates.",
+        "Flag expired or expiring certificates, missing lines, low limits and missing endorsements.",
+        "A qualified reviewer decides before acceptance."
       ],
       "page": "/portfolio/insurance.html",
       "review": "A certificate does not establish that all required coverage or endorsements are valid."
@@ -108,11 +108,11 @@
       "id": "healthcare-denial-review",
       "name": "Healthcare Intelligence & Revenue Cycle BPO",
       "sector": "Healthcare Revenue Cycle",
-      "description": "Bring denial review, receivables and payment follow-up into a recurring management cycle.",
+      "description": "Group sample denials by reason and age for a person to review.",
       "capabilities": [
-        "Organize denial reasons and aging balances. Assign follow-up to the appropriate reviewer.",
-        "Use RCM-OS to compare payments and expected amounts, investigate revenue discrepancies and review cash forecasts.",
-        "Review weekly assignments and close support reports before releasing the approved client summary."
+        "Import a synthetic denial file and group it by reason and age.",
+        "Show appeal deadlines and billed amounts as supplied, using labelled synthetic payer rules.",
+        "A person reviews the results before release."
       ],
       "page": "/portfolio/healthcare.html",
       "review": "Synthetic demonstrations only. Privacy, security, agreements and authorized data access must be in place before any client records are handled."
@@ -131,11 +131,11 @@
       "id": "legal",
       "name": "Legal Intelligence",
       "sector": "Legal",
-      "description": "Support matter administration under attorney supervision.",
+      "description": "Build a checklist for sample matter packets, under attorney supervision.",
       "capabilities": [
-        "Organize matter records, documents and contract references.",
-        "Flag deadline or billing questions for attorney review.",
-        "Release approved administrative summaries only to authorized recipients."
+        "Pick a sample contract or complaint matter. No document text is read.",
+        "Build a checklist and proposed actions, including a missing-attachment case.",
+        "A person reviews the packet before it is released."
       ],
       "page": "/portfolio/legal.html",
       "review": "Counsel retains legal judgment and confirms confidentiality and access requirements before onboarding."
@@ -168,7 +168,7 @@
       "sector": "Enterprise Operations",
       "description": "Enterprise visibility across operating signals, dependencies and decision priorities.",
       "capabilities": [
-        "Bring cross-functional signals into one review"
+        "Concept demonstration: signals from several areas in one review"
       ],
       "page": "/portfolio/index.html#meridian-industrial-intelligence"
     },
@@ -176,11 +176,11 @@
       "id": "hotelops",
       "name": "HotelOps Intelligence",
       "sector": "Hospitality",
-      "description": "Connect operating performance to the next shift’s priorities.",
+      "description": "Compare planned and recorded budget amounts and flag mismatches for review.",
       "capabilities": [
-        "Compare occupancy, average daily rate and revenue per available room.",
-        "Review expenses alongside revenue to identify pressure on profitability.",
-        "Route housekeeping, staffing and maintenance issues for follow-up."
+        "Compare planned and recorded amounts for each budget line of a synthetic hotel.",
+        "Flag spending over the supplied budget and remaining amounts or percentages that do not match.",
+        "Sample-data screens: ticket and occupancy views show sample data only."
       ],
       "page": "/portfolio/hotelops.html",
       "review": "Management reviews assumptions, access and reports before distribution."
@@ -236,7 +236,7 @@
       "sector": "Education and Workforce",
       "description": "Structured career learning, certification study and applied practice.",
       "capabilities": [
-        "Build a learning path and review progress"
+        "Concept demonstration: learning pathways and certification study"
       ],
       "page": "/portfolio/career.html"
     },
@@ -246,7 +246,7 @@
       "sector": "Education and Workforce",
       "description": "Candidate qualification and employer coordination.",
       "capabilities": [
-        "Review role fit and candidate readiness"
+        "Concept demonstration: candidate eligibility review"
       ],
       "page": "/portfolio/career.html"
     },
@@ -256,7 +256,7 @@
       "sector": "Creative and Entertainment",
       "description": "Game prototyping, production planning and interactive experience development.",
       "capabilities": [
-        "Scope prototypes and coordinate game production"
+        "Concept demonstration: game prototyping"
       ],
       "page": "/portfolio/index.html#additional-business-divisions"
     },
@@ -309,7 +309,7 @@
       "sector": "Education and Workforce",
       "description": "Applied learning for creative production and interactive entertainment.",
       "capabilities": [
-        "Practice production workflows and review learning progress"
+        "Concept demonstration: production workflow practice"
       ],
       "page": "/portfolio/index.html#additional-business-divisions"
     },
@@ -347,7 +347,7 @@
       "description": "Connect management recommendations to the records behind them.",
       "capabilities": [
         "TSM Consultz IntelliWidget guides reviewers to the issue, its business significance and the supporting information.",
-        "TSM Consultz Strategist helps teams consider next steps and identify missing evidence.",
+        "TSM Consultz Strategist helps teams consider next steps.",
         "TSM Consultz Executive Portal brings decisions and open questions to authorized reviewers."
       ],
       "review": "Available connections depend on the workflow. Agree access and human approval requirements before rollout."
