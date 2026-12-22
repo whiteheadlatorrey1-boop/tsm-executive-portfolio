@@ -240,7 +240,7 @@ footer a{color:var(--muted)}
 <section class="band" id="contact"><div class="wrap"><div class="contact"><div><p class="label" style="color:inherit;opacity:.7">Phoenix, Arizona · serving US businesses</p><h2 style="margin-top:12px">Show us the work that keeps slipping.</h2>
 <p>Book a 20-minute demo. Tell us your industry and the task, and we'll show you that service running, then outline a 30-day pilot.</p></div>
 <div class="acts"><div class="email" id="email">torreyw94@tsmatter.com</div>
-<a class="btn signal" href="mailto:torreyw94@tsmatter.com?subject=Demo%20request&amp;body=Company%3A%0AIndustry%3A%0AThe%20task%20that%20keeps%20slipping%3A%0ABest%20times%3A">Book a demo</a> <a class="btn signal" href="mailto:torreyw94@tsmatter.com?subject=Quote%20request&amp;body=Company%3A%0ATask%3A%0AItems%20per%20month%3A">Request a quote</a></div></div></div></section>
+<span style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><a class="btn signal" href="mailto:torreyw94@tsmatter.com?subject=Demo%20request&amp;body=Company%3A%0AIndustry%3A%0AThe%20task%20that%20keeps%20slipping%3A%0ABest%20times%3A">Book a demo</a><button class="textlink" type="button" data-copy="torreyw94@tsmatter.com">Copy email address</button></span> <span style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><a class="btn signal" href="mailto:torreyw94@tsmatter.com?subject=Quote%20request&amp;body=Company%3A%0ATask%3A%0AItems%20per%20month%3A">Request a quote</a><button class="textlink" type="button" data-copy="torreyw94@tsmatter.com">Copy email address</button></span></div></div></div></section>
 <section class="tsm-upgrades" id="enterprise-portfolios"><small>ENTERPRISE INTELLIGENCE</small><h2>Advanced Enterprise Solutions</h2><div class="tsm-upgrades-grid">
 <article class="tsm-upgrade-card">
 <small>Facilities and Industrial Operations</small>
@@ -271,4 +271,4 @@ footer a{color:var(--muted)}
 </main>
 <footer class="wrap"><div class="row"><span>© 2026 TSM Consultz LLC · Phoenix, Arizona</span><span><a href="portfolio/index.html">Full portfolio</a> · <a href="#safeguards">Safeguards</a> · <a href="security.html">Security and privacy</a> · <a href="about.html">About</a> · <a href="#contact">Contact</a></span></div>
 <p>Demo videos and screens use synthetic data. Narration voice: Piper LibriTTS (CC BY 4.0).</p><p>TSM Consultz LLC: We're 'Audit Time', all the time!</p><p><a href="creative.html">Music and game audio</a></p></footer>
-</body></html>
+<script>document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var t=b.getAttribute('data-copy');function done(m){b.textContent=m;setTimeout(function(){b.textContent='Copy email address'},2500)}if(!navigator.clipboard){done(t);return}navigator.clipboard.writeText(t).then(function(){done('Copied')},function(){done(t)})})})</script></body></html>
