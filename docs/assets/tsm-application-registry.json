@@ -9,7 +9,7 @@
       "capabilities": [
         "Compare contract values, actual costs and cost forecasts to see where margin is under pressure.",
         "Review work in progress (WIP), compare billing with earned revenue and keep pending change orders separate. A billing gap does not establish cash recovery.",
-        "Flag retainage variances and missing lien waiver evidence, and carry open items into the report."
+        "Assess retainage variances, unbilled and overdue change orders and missing lien waiver evidence, and carry open items into the report."
       ],
       "page": "/portfolio/construction.html",
       "review": "The lifecycle has been exercised with fictional projects. Customer imports, approvals and release procedures require separate validation."
