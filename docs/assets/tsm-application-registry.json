@@ -3,41 +3,49 @@
   "applications": [
     {
       "id": "construction",
-      "name": "Construction BPO",
+      "name": "Construction Intelligence & Construction BPO",
       "sector": "Construction",
-      "description": "Job-cost and billing review for contractors.",
+      "description": "Review work in progress on fictional projects, from costs and billing to a report a person approves.",
       "capabilities": [
-        "Review margin and billing exceptions"
+        "Compare contract values, actual costs and cost forecasts to see where margin is under pressure.",
+        "Review work in progress (WIP), compare billing with earned revenue and keep pending change orders separate. A billing gap does not establish cash recovery.",
+        "Assess retainage variances, unbilled and overdue change orders and missing lien waiver evidence, and carry open items into the report."
       ],
-      "page": "/portfolio/construction.html"
+      "page": "/portfolio/construction.html",
+      "review": "The lifecycle has been exercised with fictional projects. Customer imports, approvals and release procedures require separate validation."
     },
     {
       "id": "servicenow-l1",
-      "name": "ServiceNow L1 Ticket Copilot",
+      "name": "ServiceNow L1 Intelligence and Automation",
       "sector": "IT Service Management",
-      "description": "Ticket triage, response drafting and technician review for service desks.",
+      "description": "Draft a category, path and work note for sample tickets, for a technician to approve.",
       "capabilities": [
-        "Organize intake and route exceptions"
+        "Record a synthetic ticket by picking one of five scenarios and the impact. Ticket text is not read.",
+        "Send tickets affecting more than one user to level 2, and list what was not assessed.",
+        "A technician approves the drafted resolution. A weekly account review summarizes the tickets."
       ],
-      "page": "/portfolio/l1.html"
+      "page": "/portfolio/l1.html",
+      "review": "The demonstration uses fictional tickets. Live ServiceNow updates, fulfillment and equipment recovery require separately authorized processes."
     },
     {
       "id": "career",
       "name": "Career Training Platform",
       "sector": "Workforce Training",
-      "description": "Learning pathways, skills practice and review for career training providers.",
+      "description": "The demonstration uses one sample learner: progress is reviewed and published as a report.",
       "capabilities": [
-        "Track learner progress and readiness"
+        "Review with documented reason codes",
+        "Course completion kept separate from certification or placement"
       ],
       "page": "/portfolio/career.html"
     },
     {
       "id": "music",
-      "name": "Song Builder (Music)",
+      "name": "Music Song Builder",
       "sector": "Music & Creators",
-      "description": "Songwriting and arrangement support for independent artists and creative teams.",
+      "description": "A songwriting workspace with a co-writer at every step.",
       "capabilities": [
-        "Draft and develop song ideas"
+        "Three ideas per step to keep, edit or replace",
+        "Printable Take Sheet for the first recording"
       ],
       "page": "/portfolio/music.html"
     },
@@ -45,9 +53,10 @@
       "id": "bpo-services",
       "name": "BPO Services",
       "sector": "Business Process Outsourcing",
-      "description": "Reviewed back-office work across document intake, exception handling and delivery.",
+      "description": "Bring approved work from selected services into a shared delivery queue. Agree reporting, review and escalation responsibilities with your team.",
       "capabilities": [
-        "Coordinate human review and reporting"
+        "Review related issues across participating services",
+        "Agree the reporting scope and service levels for selected services"
       ],
       "page": "/portfolio/bpo-services.html"
     },
@@ -55,9 +64,10 @@
       "id": "college",
       "name": "College Command - Financial Aid Verification",
       "sector": "Higher Education",
-      "description": "Financial-aid document review and missing-item follow-up for colleges.",
+      "description": "Financial-aid case handling: intake, missing documents, review and an approved student-facing report.",
       "capabilities": [
-        "Organize verification work for staff review"
+        "Missing-document tracking",
+        "Approved student-facing report and PDF"
       ],
       "page": "/portfolio/college.html"
     },
@@ -65,70 +75,83 @@
       "id": "pm-copilot",
       "name": "PM Copilot",
       "sector": "Property Management",
-      "description": "Maintenance work tracking and prioritization for property operations.",
+      "description": "See which maintenance requests are overdue or aging, and which vendor has each one.",
       "capabilities": [
-        "Review overdue requests and assignments"
+        "Organize requests by property, vendor, status and due date.",
+        "List overdue requests and requests open seven days or more.",
+        "Bring open requests to a person for review."
       ],
-      "page": "/portfolio/pm-copilot.html"
+      "page": "/portfolio/pm-copilot.html",
+      "review": "Managers retain authority over scheduling and escalation."
     },
     {
       "id": "real-estate",
-      "name": "Real Estate Operations",
+      "name": "Real Estate",
       "sector": "Real Estate",
-      "description": "Transaction document review and closing-file follow-up.",
+      "description": "Review property exceptions across a portfolio.",
       "capabilities": [
-        "Identify missing items and coordinate next steps"
+        "Review outstanding items in a portfolio report."
       ],
-      "page": "/portfolio/real-estate.html"
+      "page": "/portfolio/real-estate.html",
+      "review": "Valuation, lending and title decisions remain with qualified professionals."
     },
     {
       "id": "insurance-coi",
       "name": "Insurance COI Review",
       "sector": "Insurance",
-      "description": "Certificate-of-insurance review for vendor and contractor programs.",
+      "description": "Check a certificate of insurance against requirements, one subcontractor at a time.",
       "capabilities": [
-        "Compare certificates with requirements and route exceptions"
+        "Record policy lines, limits, endorsements and expiry dates.",
+        "Flag expired or expiring certificates, missing lines, low limits and missing endorsements.",
+        "A qualified reviewer decides before acceptance."
       ],
-      "page": "/portfolio/insurance.html"
+      "page": "/portfolio/insurance.html",
+      "review": "A certificate does not establish that all required coverage or endorsements are valid."
     },
     {
       "id": "healthcare-denial-review",
-      "name": "Healthcare Denial Review",
+      "name": "Healthcare Intelligence & Revenue Cycle BPO",
       "sector": "Healthcare Revenue Cycle",
-      "description": "Denial review and appeal prioritization for healthcare teams.",
+      "description": "Group sample denials by reason and age for a person to review.",
       "capabilities": [
-        "Identify cases for qualified review"
+        "Import a synthetic denial file and group it by reason and age.",
+        "Show appeal deadlines and billed amounts as supplied, using labelled synthetic payer rules.",
+        "A person reviews the results before release."
       ],
-      "page": "/portfolio/healthcare.html"
+      "page": "/portfolio/healthcare.html",
+      "review": "Synthetic demonstrations only. Privacy, security, agreements and authorized data access must be in place before any client records are handled."
     },
     {
       "id": "hc-office-manager",
       "name": "Healthcare Office Manager",
       "sector": "Healthcare Operations",
-      "description": "Healthcare office intake, routing and follow-up coordination.",
+      "description": "Back-office documents checked for money at risk and sent for an executive decision.",
       "capabilities": [
-        "Organize document queues and exception review"
+        "Amounts, totals and differences calculated in code from the document, with the math shown",
+        "Approvals are recorded"
       ],
       "page": "/portfolio/hc-office-manager.html"
     },
     {
       "id": "legal",
-      "name": "Legal Operations",
+      "name": "Legal Intelligence",
       "sector": "Legal",
-      "description": "Document organization, summaries and matter preparation for attorney review.",
+      "description": "Build a checklist for sample matter packets, under attorney supervision.",
       "capabilities": [
-        "Prepare review packets and organize follow-up"
+        "Pick a sample contract or complaint matter. No document text is read.",
+        "Build a checklist and proposed actions, including a missing-attachment case.",
+        "A person reviews the packet before it is released."
       ],
-      "page": "/portfolio/legal.html"
+      "page": "/portfolio/legal.html",
+      "review": "Counsel retains legal judgment and confirms confidentiality and access requirements before onboarding."
     },
     {
       "id": "meridian",
       "name": "Meridian Industrial Intelligence",
       "sector": "Manufacturing & Industrial",
-      "description": "Operational intelligence for disruption assessment, modeled financial exposure and accountable executive review.",
+      "description": "Follow disruptions from source findings and financial exposure through recommendations and executive review.",
       "capabilities": [
-        "Operational assessment and modeled financial exposure",
-        "Governed Strategist and Executive review",
+        "Controlled scenarios illustrate potential impacts and review decisions",
         "Aerospace, Advanced Detection, BESS, Gigafactory, Plant Operations, Supplier Disruption, Cyber Incident, Healthcare Thermal Continuity, Life Sciences Production Continuity, Industrial Capital Project Recovery, Enterprise Cascade, SAP Integration and Digital Twin"
       ],
       "page": "/portfolio/index.html#meridian-industrial-intelligence"
@@ -147,51 +170,58 @@
       "id": "digital-twin",
       "name": "Digital Twin",
       "sector": "Enterprise Operations",
-      "description": "Enterprise visibility across operating signals, dependencies and decision priorities.",
-      "capabilities": [
-        "Bring cross-functional signals into one review"
-      ],
+      "description": "Enterprise signals, dependencies and coordinated decisions.",
+      "capabilities": [],
       "page": "/portfolio/index.html#meridian-industrial-intelligence"
     },
     {
       "id": "hotelops",
-      "name": "HotelOps / Concierge Command",
+      "name": "HotelOps Intelligence",
       "sector": "Hospitality",
-      "description": "Housekeeping, maintenance and guest-service work coordination.",
+      "description": "Compare planned and recorded budget amounts and flag mismatches for review.",
       "capabilities": [
-        "Prioritize service queues and overdue requests"
+        "Compare planned and recorded amounts for each budget line of a synthetic hotel.",
+        "Flag spending over the supplied budget and remaining amounts or percentages that do not match.",
+        "Sample-data screens: ticket and occupancy views show sample data only."
       ],
-      "page": "/portfolio/hotelops.html"
+      "page": "/portfolio/hotelops.html",
+      "review": "Management reviews assumptions, access and reports before distribution."
     },
     {
       "id": "mortgage",
-      "name": "Mortgage / Title Exceptions",
+      "name": "Mortgage Servicing Compliance",
       "sector": "Mortgage",
-      "description": "Mortgage servicing file review and exception routing.",
+      "description": "Compares amounts due with amounts received on sample loans and flags shortfalls and excess for human review.",
       "capabilities": [
-        "Organize missing documents and review priorities"
+        "Total due and variance for each loan",
+        "Shortfall, excess and match flags"
       ],
       "page": "/portfolio/mortgage.html"
     },
     {
       "id": "schools",
-      "name": "Schools Command (K-12)",
+      "name": "Schools Intelligence",
       "sector": "K-12 Education",
-      "description": "Grant expenditure and fund-code review for school districts.",
+      "description": "Review grant budgets.",
       "capabilities": [
-        "Identify spending exceptions for review"
+        "Compare planned spending to reported expenses.",
+        "Prepare a reviewed administrative summary for authorized recipients."
       ],
-      "page": "/portfolio/schools.html"
+      "page": "/portfolio/schools.html",
+      "review": "Agree privacy controls and permissions before onboarding. Demonstrations use fictional records."
     },
     {
       "id": "finops",
       "name": "FinOps Cash Leak Review",
       "sector": "Financial Operations",
-      "description": "Financial reconciliation, cash-leak review and month-end controller support.",
+      "description": "Find transactions that deserve a second look before closing the books.",
       "capabilities": [
-        "Review payment, receivable and billing exceptions"
+        "Compare invoice and payment records.",
+        "Inspect potential duplicates and unmatched transactions against source evidence.",
+        "Route unresolved differences to finance for review."
       ],
-      "page": "/portfolio/finops.html"
+      "page": "/portfolio/finops.html",
+      "review": "Potential discrepancies are neither savings nor proof of loss."
     },
     {
       "id": "mortgage-title",
@@ -207,30 +237,24 @@
       "id": "career-academy",
       "name": "Career and Certification Academy",
       "sector": "Education and Workforce",
-      "description": "Structured career learning, certification study and applied practice.",
-      "capabilities": [
-        "Build a learning path and review progress"
-      ],
+      "description": "Learning pathways and certification study.",
+      "capabilities": [],
       "page": "/portfolio/career.html"
     },
     {
       "id": "workforce-placement",
       "name": "Workforce Placement",
       "sector": "Education and Workforce",
-      "description": "Candidate qualification and employer coordination.",
-      "capabilities": [
-        "Review role fit and candidate readiness"
-      ],
+      "description": "Candidate eligibility review.",
+      "capabilities": [],
       "page": "/portfolio/career.html"
     },
     {
       "id": "game-studio",
       "name": "Game Development Studio",
       "sector": "Creative and Entertainment",
-      "description": "Game prototyping, production planning and interactive experience development.",
-      "capabilities": [
-        "Scope prototypes and coordinate game production"
-      ],
+      "description": "Game prototyping.",
+      "capabilities": [],
       "page": "/portfolio/index.html#additional-business-divisions"
     },
     {
@@ -245,21 +269,25 @@
     },
     {
       "id": "facilities",
-      "name": "Facilities Intelligence Copilot",
+      "name": "Meridian Facilities Intelligence",
       "sector": "Manufacturing & Industrial",
-      "description": "Facilities document and continuity review for operating teams.",
+      "description": "See equipment condition, maintenance exceptions and supplier obligations together before assigning follow-up.",
       "capabilities": [
-        "Organize maintenance findings for human review"
+        "Review temperature changes, unusual energy use and repeated work orders alongside the equipment history.",
+        "Prioritize overdue inspections, maintenance and supplier renewals. Trace each recommendation back to the operating record.",
+        "Assign a responsible person and review open corrective actions in a weekly management report."
       ],
-      "page": "/portfolio/facilities-intelligence.html"
+      "page": "/portfolio/facilities-intelligence.html",
+      "review": "Condition monitoring supports qualified teams. Equipment control, safety decisions and maintenance authorization remain with them."
     },
     {
       "id": "ai-product-operations",
       "name": "AI Product Operations",
       "sector": "Enterprise Technology",
-      "description": "Evaluation, assurance and cost oversight for AI-enabled workflows.",
+      "description": "Independent AI operations portfolio demonstrating evaluation, assurance, spending controls and operational governance.",
       "capabilities": [
-        "Review quality, operating cost and governance"
+        "AI evaluation and assurance",
+        "Illustrative provider comparison"
       ],
       "page": "/portfolio/ai-product-operations.html"
     },
@@ -267,9 +295,10 @@
       "id": "sap-finance",
       "name": "SAP Finance Intelligence",
       "sector": "Financial Operations",
-      "description": "Financial operations review across journal, ledger, assets and consolidation workflows.",
+      "description": "Independent financial intelligence portfolio demonstrating governed accounting workflows and financial controls.",
       "capabilities": [
-        "Organize finance controls and exception review"
+        "Financial journal review",
+        "Reconciliation and ledger controls"
       ],
       "page": "/portfolio/sap-finance.html"
     },
@@ -277,11 +306,48 @@
       "id": "digital-entertainment-academy",
       "name": "Digital Entertainment Academy",
       "sector": "Education and Workforce",
-      "description": "Applied learning for creative production and interactive entertainment.",
-      "capabilities": [
-        "Practice production workflows and review learning progress"
-      ],
+      "description": "Production workflow practice for creative and interactive entertainment.",
+      "capabilities": [],
       "page": "/portfolio/index.html#additional-business-divisions"
+    },
+    {
+      "id": "bid-intelligence",
+      "sector": "Construction",
+      "page": "/portfolio/bid-intelligence.html",
+      "name": "TSM Consultz Bid Intelligence",
+      "description": "Opportunity, Estimating & Contract Intelligence",
+      "capabilities": [
+        "Register an invitation, compare scope documents and check quantities and units. Estimators confirm measurements and resolve missing or duplicate items.",
+        "Compare costs, markup and projected margin across pricing scenarios. Generate a proposal after management review.",
+        "Reconcile the award against the proposal. Preserve approved baselines for estimate-to-actual monitoring."
+      ],
+      "review": "Construction is the first supported use case. Drawing measurements need human takeoff. Only authorized people can commit to terms."
+    },
+    {
+      "id": "document-intelligence",
+      "sector": "Business operations",
+      "page": "/portfolio/document-intelligence.html",
+      "name": "Document Intelligence",
+      "description": "Turn supported documents into structured information for review with less rekeying.",
+      "capabilities": [
+        "Organize insurance certificates, lien waivers, invoices, pay applications and change orders by document type.",
+        "Compare scope and quantity schedules with bid or contract records. Flag missing fields and conflicting values for review.",
+        "Trace extracted dates, quantities and amounts to source records before financial reconciliation."
+      ],
+      "review": "Confirm each document format and review uncertain readings. An extracted insurance limit alone cannot establish coverage."
+    },
+    {
+      "id": "meridian-intelligence",
+      "sector": "Business operations",
+      "page": "/portfolio/meridian-intelligence.html",
+      "name": "TSM Consultz Meridian Intelligence",
+      "description": "Connect management recommendations to the records behind them.",
+      "capabilities": [
+        "TSM Consultz IntelliWidget guides reviewers to the issue, its business significance and the supporting information.",
+        "TSM Consultz Strategist helps teams consider next steps.",
+        "TSM Consultz Executive Portal brings decisions and open questions to authorized reviewers."
+      ],
+      "review": "Available connections depend on the workflow. Agree access and human approval requirements before rollout."
     }
   ]
 }
